@@ -26,7 +26,7 @@
     "regexpu":          false,
     "shadow":           "outer",
     "singleGroups":     false,
-    "strict":           "implied", // "implied" for modules; "global" for cjs code
+    "strict":           "implied", // "implied" for modules; i use "global" for cjs code
     "trailingcomma":    false,
     "undef":            true,
     "unused":           true,
@@ -65,7 +65,13 @@
     "jasmine":          false,
     "jquery":           false,
     "mocha":            false,
+<<<<<<< HEAD
     "module":           true,   // modules
+||||||| f480340b
+    "module":           false,
+=======
+    "module":           false,  // change "strict" option above.
+>>>>>>> 14fb0043438cb7ca9ad5df32a3c752b52a720cff
     "mootools":         false,
     "node":             false,
     "nonstandard":      false,
